@@ -1,0 +1,54 @@
+/* ページ共通 */
+:root{
+    --navBg: #281241;
+    --mainTxt: #FEFEFE;
+
+    --mainFont: "Zen Maru Gothic", sans-serif;
+    --mainWeight: 500;
+    --font: 1.3rem;
+    --mainFz: 1.1rem;
+}
+
+html{
+    font-size: 62.5%;
+
+    scroll-behavior: smooth;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+
+
+@media (min-height: 780px) {
+    .content {
+        justify-content: flex-start; 
+        gap: 5px;
+    }
+    .btnWrap {
+        margin-top: auto;
+    }
+}
+
+.contain{
+    width: 100%;
+    max-width: 430px;  
+    min-height: 100dvh;
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+
+.content{
+    background: url(../img/background.png) no-repeat 50% 25% / cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 105px;
+
+    /* index */
+    padding-top: 60px;
+}
+
