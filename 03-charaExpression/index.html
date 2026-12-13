@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- 各ファイル -->
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
+
+    <title>farm</title>
+</head>
+<body>
+    <div class="contain">
+
+        <div class="content">
+
+            <!-- キャラクター -->
+            <div class="charaWrap" id="charaWrap">
+                <img src="img/catCharacter.png"
+                    data-normal="img/catCharacter.png"
+                    data-happy="img/catCharacter_happy.png"
+                    alt=""
+                    class="character"
+                    id="characterImg">
+
+                    <img src="img/cathappy.png"
+                    alt=""
+                    class="character characterOverlay"
+                    id="characterOverlayImg">
+
+            </div>
+
+            <!-- ボタン各種 -->
+            <div class="btnWrap">
+                <a class="btn food" id="seedBtn">
+                    <p>ごはん</p>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- ご飯選択 -->
+        <div class="foodSelect" id="foodSelect">
+            <button type="button" class="closeFoodBtn" id="closeFoodBtn" aria-label="閉じる">×</button>
+            <div class="foodList">
+                <button type="button" class="foodItemBtn"
+                        data-food="ジャガイモ"
+                        data-happy="img/catHappy.png">
+                    <img src="img/jagaFood.png" alt="ジャガイモ">
+                </button>
+
+                <button type="button" class="foodItemBtn"
+                        data-food="トマト"
+                        data-happy="img/catHappy.png">
+                    <img src="img/tomatoFood.png" alt="トマト">
+                </button>
+            </div>
+        </div>
+
+
+
+    </div>
+</body>
+</html>
