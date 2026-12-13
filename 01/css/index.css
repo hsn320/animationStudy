@@ -44,7 +44,6 @@ li{
     background: url(../img/background.png) no-repeat 50% 25% / cover;
     height: 100vh;
     display: flex;
-    flex-direction: column;
     justify-content: space-between;
     padding-bottom: 105px;
 
@@ -52,3 +51,22 @@ li{
     padding-top: 60px;
 }
 
+.charaWrap{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.character{
+    width: 40%;
+    animation: catChara 2.5s ease-in-out infinite;
+}
+
+@keyframes catChara {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
