@@ -1,0 +1,412 @@
+/* ページ共通 */
+:root{
+    --navBg: #281241;
+    --mainTxt: #FEFEFE;
+
+    --mainFont: "Zen Maru Gothic", sans-serif;
+    --mainWeight: 500;
+    --font: 1.3rem;
+    --mainFz: 1.1rem;
+}
+
+html{
+    font-size: 62.5%;
+
+    scroll-behavior: smooth;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+
+
+@media (min-height: 780px) {
+    .content {
+        justify-content: flex-start; 
+        gap: 5px;
+    }
+    .btnWrap {
+        margin-top: auto;
+    }
+}
+
+.contain{
+    width: 100%;
+    max-width: 430px;  
+    min-height: 100dvh;
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+
+.content{
+    background: url(../img/background.png) no-repeat 50% 25% / cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 80px;
+
+    /* index */
+    padding-top: 130px;
+}
+
+/* トップ */
+.topWrap{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 0 15px;
+    position: relative;
+}
+
+/* 家 */
+.homeWrap{
+    a{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        position: relative;
+        z-index: 1;
+
+    }
+}
+.homeBtn{
+    width: 95px;
+    height: 65px;
+}
+.homeImg{
+    width: 220px;
+    height: auto;
+}
+
+/* キャラクター */
+.guideChara{
+    height: 165px;
+    margin-left: -35px;
+    margin-bottom: -14px;
+    position: relative;
+    z-index: 2;
+}
+
+/* 持ち物 */
+.itemBtn{
+    width: 75px;
+    margin-left: -10%;
+    margin-bottom: -50px;
+    position: relative;
+}
+
+/* 畑 */
+.farmWrap{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+}
+.farmContent{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    img{
+        width: min(520px, 185%);
+        height: auto;
+    }
+}
+
+/* 畑ボタン */
+.plant {
+    position: absolute;
+    width: 38%;
+    transform: translate(-50%, -50%);
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.plant img {
+    width: 100%;
+    height: auto;
+    display: block;
+    pointer-events: none;
+}
+.plant:active {
+    transform: translate(-50%, -50%) scale(0.95);
+}
+
+/* 畑ボタン位置調整 */
+.level-top {
+    top: 27%;
+    left: 50%;
+}
+.level-right-top {
+    top: 41%;
+    left: 82%;
+}
+.level-right-bottom {
+    top: 68%;
+    left: 82%;
+}
+.level-bottom {
+    top: 80%;
+    left: 50%;
+}
+.level-left-bottom {
+    top: 68%;
+    left: 18%;
+}
+.level-left-top {
+    top: 41%;
+    left: 18%;
+}
+
+/* 植える前吹き出し */
+.seedBubble {
+    position: absolute;
+    bottom: 65%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 54px;
+    padding: 4px 8px;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 11;
+    animation: floatBubble 2s ease-in-out infinite;
+}
+
+@keyframes floatBubble {
+    0%, 100% {
+        transform: translate(-50%, 0);
+    }
+    50% {
+        transform: translate(-50%, -3px);
+    }
+}
+/* タネまき開始後吹き出し消す */
+.plant.is-planted .seedBubble,
+.plant.is-planted .seedBubbleImg {
+    display: none !important;
+}
+
+
+/* タネ選択 */
+.plantActive{
+    /* position: absolute; */
+    /* display: block; */
+    position: fixed;
+    left: 0;
+    bottom: 90px;
+    width: 100%;
+    height: 140px;
+    background: #224B6B;
+    border-radius: 20px 20px 0 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    button > img{
+        /* width: 90px; */
+        height: 110px;
+    }
+}
+
+/* ボタン各種 */
+.btnWrap{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 0 12px;
+    margin-top: 12px;
+    /* z-index: 10; */
+}
+.btn{
+    width: 35%;
+    max-width: 130px;
+    height: 85px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 90px;
+    background: #359EBC;
+    box-shadow: 0 0 21.1px 0 rgba(255, 255, 255, 0.90) inset;
+    text-align: center;
+    a > img{
+        height: 50px;
+    }
+    p{
+        font-family: var(--mainFont);
+        font-weight: var(--mainWeight);
+        font-size: var(--font);
+        color: var(--mainTxt);
+        border-radius: 20px;
+        text-align: center;
+        width: 65px;
+        height: 20px;
+    }
+}
+.seed{
+    p{
+        background: #549431;
+    }
+}
+
+/* 選択中畑光る */
+.plant.is-selected {
+    filter: drop-shadow(0 0 8px #ffffff);
+}
+
+/* タネ袋画像 */
+.plant .seedBagImg {
+    position: absolute;
+    top: -45%;
+    right: -25%;
+    /* max-width: 130px;
+    width: 65%;
+    height: auto; */
+    max-height: 130px;
+    width: auto;
+    height: 80%;
+    display: none;
+    pointer-events: none;
+    z-index: 15;
+}
+
+.plant .seedBagImg.is-animating {
+    display: block;
+    animation: pourSeed 3.2s ease-in-out forwards;
+}
+
+/* 芽の画像 */
+.sproutImg {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 80px;
+    width: 40%;
+    height: auto;
+    display: none;
+    pointer-events: none;
+    z-index: 12;
+}
+
+.sproutImg.is-visible {
+    display: block;
+    animation: sproutPop 0.7s ease-out forwards;
+}
+
+@keyframes pourSeed {
+    0%   { opacity: 0; transform: translate(10px, -10px) rotate(0deg); }
+    20%  { opacity: 1; transform: translate(0, 0) rotate(0deg); }
+    50%, 70% { opacity: 1; transform: translate(-6px, 4px) rotate(0deg); }
+    90%  { opacity: 1; transform: translate(0, 0) rotate(0deg); }
+    100% { opacity: 0; transform: translate(0, -6px) rotate(0deg); }
+}
+
+@keyframes sproutPop {
+    0%   { transform: translate(-50%, -50%) scale(0); }
+    70%  { transform: translate(-50%, -50%) scale(1.15); }
+    100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+#seedSelect {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 100%);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    width: 100%;
+    max-width: 430px;
+    background: rgba(34, 48, 74, 0.96);
+    padding: 32px 16px 16px;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    z-index: 100;
+    box-sizing: border-box;
+    transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 0.22s ease,
+                visibility 0.22s ease;
+}
+#seedSelect.is-open {
+    transform: translate(-50%, 0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.closeSeedBtn {
+    position: absolute;
+    top: 8px;
+    right: 14px;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 101;
+}
+
+#seedSelect .plantActive {
+    position: static !important;
+    transform: none !important;
+    width: 100% !important;
+    background: transparent !important;
+    padding: 0 !important;
+    display: flex;
+    gap: 12px;
+}
+
+/* タネカード */
+#seedSelect .plantActive button {
+    width: 82px;
+    height: auto;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+#seedSelect .plantActive button img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.sproutImg {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    width: 58%;
+    height: auto;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 12;
+}
+
+/* アニメーション */
+.sproutImg.is-visible {
+    opacity: 1;
+    visibility: visible;
+    animation: sproutPop 0.6s ease-out forwards;
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- 各ファイル -->
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/index.js" defer></script>
+
+    <title>farm</title>
+</head>
+<body>
+    <div class="contain">
+
+        <div class="content">
+
+
+            <!-- 畑 -->
+            <div class="farmWrap">
+                <div class="farmContent">
+                    <img src="img/farmBase.svg" alt="">
+
+                    <button type="button" class="plant level-top" aria-label="畑1">
+                        <img src="img/levelA.png" alt="">
+
+                        <span class="seedBubble">
+                            <img src="img/fukidasiA.png" alt="" class="seedBubbleImg">
+                        </span>
+
+                        <img src="img/seedjaga.png" alt="" class="seedBagImg">
+                        <img src="img/jaga.png" alt="" class="sproutImg">
+                    </button>
+
+                    <button type="button" class="plant level-right-top" aria-label="畑2">
+                        <img src="img/levelA.png" alt="">
+                        <img src="img/seed.png" alt="" class="seedBagImg">
+                        <img src="img/jaga.png" alt="" class="sproutImg">
+                    </button>
+
+                    <button type="button" class="plant level-right-bottom" aria-label="畑3">
+                        <img src="img/levelSR.png" alt="">
+                        <img src="img/seed.png" alt="" class="seedBagImg">
+                        <img src="img/jaga.png" alt="" class="sproutImg">
+                    </button>
+
+                    <button type="button" class="plant level-bottom" aria-label="畑4">
+                        <img src="img/levelSR.png" alt="">
+                        <img src="img/seed.png" alt="" class="seedBagImg">
+                        <img src="img/jaga.png" alt="" class="sproutImg">
+                    </button>
+
+                    <button type="button" class="plant level-left-bottom" aria-label="畑5">
+                        <img src="img/levelSSR.png" alt="">
+                        <img src="img/seed.png" alt="" class="seedBagImg">
+                        <img src="img/jaga.png" alt="" class="sproutImg">
+                    </button>
+
+                    <button type="button" class="plant level-left-top" aria-label="畑6">
+                        <img src="img/levelSSR.png" alt="">
+                        <img src="img/seed.png" alt="" class="seedBagImg">
+                        <img src="img/jaga.png" alt="" class="sproutImg">
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- ボタン各種 -->
+            <div class="btnWrap">
+                <a class="btn seed" id="seedBtn">
+                    <img src="img/seed.svg" alt="" class="seed">
+                    <p>種まき</p>
+                </a>
+            </div>
+
+
+            <!-- タネ選択 -->
+            <div id="seedSelect">
+                <button type="button" class="closeSeedBtn" id="closeSeedBtn" aria-label="閉じる">×</button>
+                <div class="plantActive">
+                    <button type="button" 
+                            aria-label="タネ選択じゃがいも" 
+                            data-seed="img/seedjaga.png" 
+                            data-seed-pour="img/jagaBagPour.png"
+                            data-sprout="img/jaga.png">
+                        <img src="img/jagaSeed.png" alt="">
+                    </button>
+                    <button type="button" aria-label="タネ選択とまと" data-seed="img/tomatoSeed.png" data-sprout="img/sprout.png">
+                        <img src="img/tomatoSeed.png" alt="">
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
