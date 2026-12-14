@@ -27,7 +27,6 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.addEventListener('click', () => {
             if (!characterOverlayImg) return;
 
-            // メニューを閉じる
             if (foodSelect) {
                 foodSelect.classList.remove('is-open');
             }
@@ -39,18 +38,18 @@ document.addEventListener('DOMContentLoaded', () => {
             const happySrc = btn.dataset.happy || characterOverlayImg.src;
             characterOverlayImg.src = happySrc;
 
-            // ふんわり喜び画像を表示し、通常キャラを薄くする
+            // 通常キャラを薄くする
             showTimer = setTimeout(() => {
                 if (charaWrap) charaWrap.classList.add('is-happy-active');
                 characterOverlayImg.classList.add('is-visible');
             }, 320);
 
-            // 3.4秒後に喜び画像をふんわり消す
+            // 喜び画像を消す
             hideTimer = setTimeout(() => {
                 characterOverlayImg.classList.remove('is-visible');
             }, 4500);
 
-            // 喜び画像が消えきる頃に通常キャラを戻す（二重重なり防止）
+            // 通常キャラを戻す
             restoreNormalTimer = setTimeout(() => {
                 if (charaWrap) charaWrap.classList.remove('is-happy-active');
             }, 5300);

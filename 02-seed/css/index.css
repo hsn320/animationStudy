@@ -48,56 +48,7 @@ li{
     justify-content: space-between;
     padding-bottom: 80px;
 
-    /* index */
     padding-top: 130px;
-}
-
-/* トップ */
-.topWrap{
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    padding: 0 15px;
-    position: relative;
-}
-
-/* 家 */
-.homeWrap{
-    a{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        position: relative;
-        z-index: 1;
-
-    }
-}
-.homeBtn{
-    width: 95px;
-    height: 65px;
-}
-.homeImg{
-    width: 220px;
-    height: auto;
-}
-
-/* キャラクター */
-.guideChara{
-    height: 165px;
-    margin-left: -35px;
-    margin-bottom: -14px;
-    position: relative;
-    z-index: 2;
-}
-
-/* 持ち物 */
-.itemBtn{
-    width: 75px;
-    margin-left: -10%;
-    margin-bottom: -50px;
-    position: relative;
 }
 
 /* 畑 */
@@ -168,7 +119,6 @@ li{
     left: 18%;
 }
 
-/* 植える前吹き出し */
 .seedBubble {
     position: absolute;
     bottom: 65%;
@@ -193,17 +143,14 @@ li{
         transform: translate(-50%, -3px);
     }
 }
-/* タネまき開始後吹き出し消す */
+
 .plant.is-planted .seedBubble,
 .plant.is-planted .seedBubbleImg {
     display: none !important;
 }
 
 
-/* タネ選択 */
 .plantActive{
-    /* position: absolute; */
-    /* display: block; */
     position: fixed;
     left: 0;
     bottom: 90px;
@@ -217,7 +164,6 @@ li{
     gap: 20px;
     padding: 20px;
     button > img{
-        /* width: 90px; */
         height: 110px;
     }
 }
@@ -266,19 +212,14 @@ li{
     }
 }
 
-/* 選択中畑光る */
 .plant.is-selected {
     filter: drop-shadow(0 0 8px #ffffff);
 }
 
-/* タネ袋画像 */
 .plant .seedBagImg {
     position: absolute;
     top: -45%;
     right: -25%;
-    /* max-width: 130px;
-    width: 65%;
-    height: auto; */
     max-height: 130px;
     width: auto;
     height: 80%;

@@ -53,7 +53,6 @@ li {
     box-sizing: border-box;
 }
 
-/* キャラクター＆重なり防止クロスフェード */
 .charaWrap {
     position: relative;
     display: flex;
@@ -71,7 +70,6 @@ li {
     transition: opacity 0.65s ease-in-out;
 }
 
-/* 喜び画像表示中は通常キャラを消して重なりを防ぐ */
 .charaWrap.is-happy-active .character:not(.characterOverlay) {
     opacity: 0;
     animation-play-state: paused;
@@ -161,7 +159,6 @@ li {
     height: 20px;
 }
 
-/* 下からスライドするご飯選択メニュー */
 .foodSelect {
     position: fixed;
     bottom: 0;
@@ -217,17 +214,12 @@ li {
     flex-direction: column;
     align-items: center;
     gap: 6px;
-    /* color: var(--mainTxt);
-    font-family: var(--mainFont);
-    font-size: var(--mainFz); */
 }
 
 .foodItemBtn img {
     width: 90px;
     height: auto;
     object-fit: contain;
-    /* background: #ffffff;
-    border: 3px solid #22c55e; */
     border-radius: 8px;
     padding: 6px;
     box-sizing: border-box;
