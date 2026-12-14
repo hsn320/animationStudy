@@ -38,18 +38,15 @@ document.addEventListener('DOMContentLoaded', () => {
             const happySrc = btn.dataset.happy || characterOverlayImg.src;
             characterOverlayImg.src = happySrc;
 
-            // 通常キャラを薄くする
             showTimer = setTimeout(() => {
                 if (charaWrap) charaWrap.classList.add('is-happy-active');
                 characterOverlayImg.classList.add('is-visible');
             }, 320);
 
-            // 喜び画像を消す
             hideTimer = setTimeout(() => {
                 characterOverlayImg.classList.remove('is-visible');
             }, 4500);
 
-            // 通常キャラを戻す
             restoreNormalTimer = setTimeout(() => {
                 if (charaWrap) charaWrap.classList.remove('is-happy-active');
             }, 5300);
